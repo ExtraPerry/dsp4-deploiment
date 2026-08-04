@@ -1,0 +1,19 @@
+{
+  "name": "express-prototype",
+  "version": "1.0.0",
+  "description": "Simple OS health check server built with Express.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "health-check",
+    "os",
+    "metrics"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
